@@ -10,7 +10,7 @@ import Teams from "./pages/Teams";
 import Results from "./pages/Results";
 import News from "./pages/News";
 import Contact from "./pages/Contact";
-import ComingSoon from "./pages/comingSoon.jsx";
+import ComingSoon from "./pages/ComingSoon.jsx";
 import Hyderabad from "./pages/hyderabad.jsx";
 export default function App() {
   return (
@@ -25,8 +25,8 @@ export default function App() {
         <Route path="/results" element={<Results />} />
         <Route path="/news" element={<News />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/ComingSoon" element={<comingSoon />} />
-          <Route path="/Hyderabad" element={<Hyderabad />} />
+        <Route path="/ComingSoon" element={<ComingSoon />} />
+        <Route path="/Hyderabad" element={<Hyderabad />} />
       </Routes>
       <Footer />
     </div>
