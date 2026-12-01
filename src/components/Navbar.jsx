@@ -118,12 +118,13 @@ export default function Navbar() {
                    <a href="/ComingSoon" onClick={close}>
                     West
                   </a>
-                  <Link to="/nationals" onClick={close}>
-                    National
-                  </Link>
                 </div>
               )}
             </div>
+
+            <NavLink to="/nationals" onClick={close}>
+              Nationals
+            </NavLink>
 
             <NavLink to="/events" onClick={close}>
               Events

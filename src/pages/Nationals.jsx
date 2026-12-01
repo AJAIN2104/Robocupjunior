@@ -25,7 +25,7 @@ const competitions = [
   },
   {
     number: "02",
-    title: "OnStage",
+    title: "Soccer",
     description:
       "Combine robotics, creativity, and technology to create an engaging robotic performance.",
     icon: Sparkles,
