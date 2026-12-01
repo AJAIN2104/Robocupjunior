@@ -25,7 +25,7 @@ export default function App() {
         <Route path="/results" element={<Results />} />
         <Route path="/news" element={<News />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/ComingSoon" element={<ComingSoon />} />
+        <Route path="/ComingSoon" element={<comingSoon />} />
           <Route path="/Hyderabad" element={<Hyderabad />} />
       </Routes>
       <Footer />
