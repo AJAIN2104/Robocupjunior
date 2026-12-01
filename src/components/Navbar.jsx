@@ -118,9 +118,9 @@ export default function Navbar() {
                    <a href="/ComingSoon" onClick={close}>
                     West
                   </a>
-                  <a href="/Nationals" onClick={close}>
+                  <Link to="/nationals" onClick={close}>
                     National
-                  </a>
+                  </Link>
                 </div>
               )}
             </div>
