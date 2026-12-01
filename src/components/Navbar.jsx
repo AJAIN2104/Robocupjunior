@@ -129,6 +129,9 @@ export default function Navbar() {
             <NavLink to="/events" onClick={close}>
               Events
             </NavLink>
+            <NavLink to="/nationals" onClick={close}>
+              Nationals
+            </NavLink>
 
             
 
