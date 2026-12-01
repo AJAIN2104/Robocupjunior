@@ -10,8 +10,8 @@ import Teams from "./pages/Teams";
 import Results from "./pages/Results";
 import News from "./pages/News";
 import Contact from "./pages/Contact";
-import ComingSoon from "./pages/comingsoon.jsx";
-import Hyderabad from "./pages/Hyderabad.jsx";
+import ComingSoon from "./pages/ComingSoon.jsx";
+import Hyderabad from "./pages/hyderabad.jsx";
 export default function App() {
   return (
     <div className="app">
