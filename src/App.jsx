@@ -12,6 +12,7 @@ import News from "./pages/News";
 import Contact from "./pages/Contact";
 import ComingSoon from "./pages/ComingSoon.jsx";
 import Hyderabad from "./pages/hyderabad.jsx";
+import Nationals from "./pages/Nationals";
 export default function App() {
   return (
     <div className="app">
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/ComingSoon" element={<ComingSoon />} />
         <Route path="/Hyderabad" element={<Hyderabad />} />
+        <Route path="/nationals" element={<Nationals />} />
       </Routes>
       <Footer />
     </div>
