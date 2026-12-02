@@ -709,7 +709,7 @@ export default function Nationals() {
             </div>
             <div>
               <p className="nat-info-label">Total Fee Including GST</p>
-              <p className="nat-info-value">₹8,354.40*</p>
+              <p className="nat-info-value">₹6,000.00 +tax</p>
             </div>
           </div>
         </div>
