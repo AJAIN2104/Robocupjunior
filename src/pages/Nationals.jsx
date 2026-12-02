@@ -42,7 +42,6 @@ const competitions = [
 ];
 
 const venueAddress = "Knowledge Habitat School, Bengaluru, Karnataka, India";
-t
 const mapsUrl =
   "https://www.google.com/maps/search/?api=1&query=" +
   encodeURIComponent(venueAddress);
