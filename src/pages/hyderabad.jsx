@@ -41,6 +41,8 @@ const competitions = [
   },
 ];
 
+const registrationUrl = "https://forms.gle/h7wpAjwPXzQjomoH9";
+
 const venueAddress =
   "Vasavi Public School, H.No. 3-6-215, Street No. 15, AP State Housing Board, Himayathnagar (Near Urdu Hall), Hyderabad, Telangana - 500029";
 
@@ -701,7 +703,15 @@ export default function Hyderabad() {
             </p>
 
             <div className="hyd-hero-actions">
-              <a className="hyd-button hyd-button-primary" href="#competitions">
+              <a
+                className="hyd-button hyd-button-primary"
+                href={registrationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Register Now <ArrowUpRight size={18} />
+              </a>
+              <a className="hyd-button hyd-button-secondary" href="#competitions">
                 Explore Competitions <ArrowUpRight size={18} />
               </a>
 
@@ -925,8 +935,13 @@ export default function Hyderabad() {
               </p>
             </div>
 
-            <a className="hyd-button" href="#registration-fee">
-              View Event Details <ArrowUpRight size={18} />
+            <a
+              className="hyd-button"
+              href={registrationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Register Now <ArrowUpRight size={18} />
             </a>
           </div>
         </div>
