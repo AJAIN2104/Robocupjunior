@@ -42,7 +42,7 @@ const competitions = [
 ];
 
 const venueAddress = "Knowledge Habitat School, Bengaluru, Karnataka, India";
-
+t
 const mapsUrl =
   "https://www.google.com/maps/search/?api=1&query=" +
   encodeURIComponent(venueAddress);
@@ -784,17 +784,17 @@ export default function Nationals() {
 
               <div className="nat-fee-line">
                 <span>Base fee</span>
-                <strong>₹7,080.00</strong>
+                <strong>₹6,000.00</strong>
               </div>
 
               <div className="nat-fee-line">
                 <span>GST (18%)</span>
-                <strong>₹1,274.40</strong>
+                <strong>₹tax</strong>
               </div>
 
               <div className="nat-fee-total">
                 <span className="nat-total-label">Total payable</span>
-                <span className="nat-total-amount">₹8,354.40</span>
+                <span className="nat-total-amount">₹6,000.00 +tax</span>
                 <div className="nat-total-note">
                   *Same fee structure as the Hyderabad page; confirmation
                   for Nationals is required.
