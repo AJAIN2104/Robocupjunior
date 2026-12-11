@@ -4892,3 +4892,9 @@ select {
     padding: 20px;
   }
 }
+
+/* Keep the full navigation comfortable with the Achievements link. */
+@media (min-width: 761px) and (max-width: 1240px) {
+  .nav-inner { height: auto; min-height: 76px; flex-wrap: wrap; gap: 14px; padding-block: 14px; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 14px 18px; }
+}

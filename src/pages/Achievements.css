@@ -1,0 +1,48 @@
+﻿.achievements-page { background: var(--paper); }
+.achievement-hero { padding: 88px 0 80px; background: var(--navy); color: #fff; }
+.achievement-eyebrow { display: block; color: #c13b12; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+.achievement-hero .achievement-eyebrow { color: #ff825c; }
+.achievement-hero h1 { margin: 24px 0; font-size: clamp(42px, 6.5vw, 84px); line-height: 1.04; letter-spacing: -.055em; }
+.achievement-hero h1 em { color: #ff825c; font-style: normal; }
+.achievement-hero p { max-width: 560px; color: #bec8d5; font-size: 18px; }
+.achievement-jump { display: inline-flex; align-items: center; gap: 12px; margin-top: 16px; color: #fff; font-size: 14px; font-weight: 700; }
+.achievement-story { padding-top: 70px; padding-bottom: 90px; scroll-margin-top: 100px; }
+.achievement-intro { max-width: 920px; }
+.achievement-award { display: inline-flex; align-items: center; gap: 9px; margin-top: 24px; padding: 10px 15px; border: 1px solid #e4d19a; border-radius: 30px; background: #fff4d5; color: #79550b; font-size: 13px; font-weight: 750; }
+.achievement-intro h2, .achievement-press h2 { margin: 22px 0; font-size: clamp(30px, 4vw, 49px); line-height: 1.15; letter-spacing: -.04em; }
+.achievement-lead { max-width: 780px; color: #526071; font-size: 19px; line-height: 1.8; }
+.achievement-meta { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 26px 0 32px; color: #526071; font-size: 13px; }
+.achievement-meta span { display: inline-flex; align-items: center; gap: 8px; }
+.achievement-meta svg { flex-shrink: 0; color: #bd3d16; }
+.achievement-photo { margin: 0; }
+.achievement-photo img { display: block; width: 100%; height: auto; border-radius: 22px; }
+.achievement-photo figcaption { margin-top: 12px; color: #596574; font-size: 12px; }
+.achievement-details { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 70px; align-items: start; padding: 64px 0; }
+.achievement-copy h3 { margin: 18px 0 14px; font-size: 27px; line-height: 1.25; letter-spacing: -.03em; }
+.achievement-copy p { color: #526071; line-height: 1.85; }
+.achievement-copy p + h3 { margin-top: 32px; }
+.achievement-copy .achievement-source { margin-top: 30px; font-size: 12px; }
+.achievement-facts { padding: 30px; border-radius: 22px; background: #fff; border: 1px solid var(--line); }
+.achievement-facts > svg { color: #bd3d16; }
+.achievement-facts h3 { margin: 14px 0 24px; font-size: 21px; }
+.achievement-facts dl { margin: 0; }
+.achievement-facts dl div { padding: 14px 0; border-top: 1px solid var(--line); }
+.achievement-facts dt { margin-bottom: 5px; color: #596574; font-size: 12px; }
+.achievement-facts dd { margin: 0; font-size: 15px; font-weight: 650; }
+.achievement-press { display: grid; grid-template-columns: 1fr .8fr; gap: 70px; align-items: start; padding: 45px; border: 1px solid var(--line); border-radius: 24px; background: #fff; }
+.achievement-press p { max-width: 460px; color: #526071; line-height: 1.8; }
+.achievement-press-link { display: inline-flex; align-items: center; gap: 9px; margin-top: 14px; color: #bd3d16; font-size: 14px; font-weight: 750; }
+.achievement-clipping { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 12px 35px #07101c12; }
+.achievement-clipping img { display: block; width: 100%; height: auto; }
+.achievement-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.achievements-page a:focus-visible { outline: 3px solid var(--orange); outline-offset: 5px; }
+@media (max-width: 760px) {
+  .achievement-hero { padding: 60px 0; }
+  .achievement-story { padding-top: 42px; padding-bottom: 55px; }
+  .achievement-details, .achievement-press { grid-template-columns: 1fr; gap: 30px; }
+  .achievement-details { padding: 40px 0; }
+  .achievement-press { padding: 24px; }
+  .achievement-lead { font-size: 17px; }
+  .achievement-photo img { border-radius: 12px; }
+  .achievement-clipping { width: 100%; max-width: 440px; margin-inline: auto; }
+}

@@ -29,6 +29,7 @@ export default function Footer() {
         <div>
           <h4>Resources</h4>
           <Link to="/results">Results</Link>
+          <Link to="/achievements">Achievements</Link>
           <Link to="/news">News</Link>
           <a href="#">Rules & Guides</a>
           <a href="#">Downloads</a>

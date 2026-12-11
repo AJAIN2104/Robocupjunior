@@ -9,6 +9,7 @@ import Events from "./pages/Events";
 import Teams from "./pages/Teams";
 import Results from "./pages/Results";
 import News from "./pages/News";
+import Achievements from "./pages/Achievements";
 import Contact from "./pages/Contact";
 import ComingSoon from "./pages/ComingSoon.jsx";
 import Hyderabad from "./pages/hyderabad.jsx";
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="/teams" element={<Teams />} />
         <Route path="/results" element={<Results />} />
         <Route path="/news" element={<News />} />
+        <Route path="/achievements" element={<Achievements />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/ComingSoon" element={<ComingSoon />} />
         <Route path="/Hyderabad" element={<Hyderabad />} />

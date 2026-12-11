@@ -136,6 +136,10 @@ export default function Navbar() {
               Results
             </NavLink>
 
+            <NavLink to="/achievements" onClick={close}>
+              Achievements
+            </NavLink>
+
             <NavLink to="/news" onClick={close}>
               News
             </NavLink>
