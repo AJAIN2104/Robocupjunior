@@ -106,6 +106,10 @@ export default function Navbar() {
                  North
               </a>
               
+                  <Link to="/bangalore" onClick={close}>
+                    Bengaluru
+                  </Link>
+
                   <a href="/Hyderabad" onClick={close}>
                     Hyderabad </a>
         

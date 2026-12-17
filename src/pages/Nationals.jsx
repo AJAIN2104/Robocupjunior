@@ -41,9 +41,6 @@ const competitions = [
   },
 ];
 
-const registrationUrl =
-  "https://docs.google.com/forms/d/e/1FAIpQLScfrmK7BrrgTHLaq0RfnNZRsi3Gc1w8jDwgskMzO2_TyT12-g/viewform?usp=sharing&ouid=112172292433476031909";
-
 const venueAddress = "Knowledge Habitat School, Bengaluru, Karnataka, India";
 const mapsUrl =
   "https://www.google.com/maps/search/?api=1&query=" +
@@ -643,14 +640,6 @@ export default function Nationals() {
             </p>
 
             <div className="nat-actions">
-              <a
-                className="nat-btn nat-btn-primary"
-                href={registrationUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Register Now <ArrowUpRight size={18} />
-              </a>
 
               <a className="nat-btn nat-btn-primary" href="#nat-competitions">
                 Explore Competitions <ArrowUpRight size={18} />
@@ -867,14 +856,6 @@ export default function Nationals() {
               </p>
             </div>
 
-            <a
-              className="nat-btn"
-              href={registrationUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Register Now <ArrowUpRight size={18} />
-            </a>
           </div>
         </div>
 

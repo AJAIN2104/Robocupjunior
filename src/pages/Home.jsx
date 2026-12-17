@@ -7,11 +7,9 @@ import SectionHeading from "../components/SectionHeading";
 import CompetitionCards from "../components/CompetitionCards";
 import Timeline from "../components/Timeline";
 import FAQ from "../components/FAQ";
-import NationalsAnnouncement from "../components/NationalsAnnouncement";
 
 export default function Home(){
  return <>
-  <NationalsAnnouncement/>
   <Hero/>
   <main>
     <section className="intro section">
