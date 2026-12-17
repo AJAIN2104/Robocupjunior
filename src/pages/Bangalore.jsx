@@ -8,7 +8,7 @@ const registrationUrl =
 const venueAddress =
   "The Knowledge Habitat School, Survey No. 13, Nehru Nagar, Shivanahalli Road, Off Jakkur – Yelahanka Road, Bengaluru, Karnataka 560064";
 const mapsUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(venueAddress);
-const mapEmbedUrl = "https://maps.google.com/maps?q=" + encodeURIComponent(venueAddress) + "&z=15&output=embed";
+const mapEmbedUrl = "https://www.google.com/maps?q=" + encodeURIComponent(venueAddress) + "&z=15&output=embed";
 
 function RegisterButton() {
   return (
