@@ -1,0 +1,104 @@
+.blr-page {
+  --blr-ink: #07101c;
+  --blr-orange: #ff653d;
+  --blr-yellow: #ffc928;
+  background: #f6f7f5;
+  color: var(--blr-ink);
+}
+.blr-page *, .blr-page *::before, .blr-page *::after { box-sizing: border-box; }
+.blr-container { width: min(1160px, calc(100% - 48px)); margin: 0 auto; }
+.blr-hero {
+  padding: 84px 0 88px;
+  color: #fff;
+  background: radial-gradient(ellipse at 85% 20%, #ff653d24, transparent 45%), radial-gradient(ellipse at 0 100%, #3887c526, transparent 50%), #07101c;
+}
+.blr-hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 72px; align-items: center; }
+.blr-badge { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; border: 1px solid #ffc92850; border-radius: 100px; color: #ffe084; background: #ffc9280d; font-size: 12px; font-weight: 800; }
+.blr-badge span { width: 7px; height: 7px; border-radius: 50%; background: var(--blr-yellow); }
+.blr-page .blr-eyebrow { margin: 0 0 18px; color: #c44321; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; line-height: 1.7; }
+.blr-hero .blr-eyebrow { margin-top: 26px; color: #a9b9cd; }
+.blr-page h1 { margin: 0; color: #fff; font-size: clamp(48px, 6.8vw, 82px); line-height: 1.03; letter-spacing: -3px; font-weight: 900; }
+.blr-page h1 em { color: var(--blr-orange); font-style: normal; }
+.blr-hero-copy { max-width: 490px; margin: 24px 0 0; color: #bdc9d8; font-size: 17px; line-height: 1.8; }
+.blr-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.blr-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 19px; border: 1px solid transparent; border-radius: 10px; text-decoration: none; font-size: 14px; font-weight: 800; line-height: 1.4; transition: transform .2s; }
+.blr-button:hover { transform: translateY(-2px); }
+.blr-button-primary { color: #111827; background: var(--blr-yellow); }
+.blr-button-outline { color: #fff; border-color: #ffffff40; background: #ffffff08; }
+.blr-button-dark { color: #fff; background: var(--blr-ink); }
+.blr-date-card { padding: 30px; border: 1px solid #ffffff29; border-radius: 24px; background: linear-gradient(150deg, #ffffff0e, #ffffff03); box-shadow: 0 25px 70px #0003; }
+.blr-date-card-top { display: flex; align-items: center; gap: 12px; padding-bottom: 25px; border-bottom: 1px solid #ffffff20; color: var(--blr-yellow); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.blr-date-month { margin: 28px 0 0; color: #c4cfdb; font-size: 15px; font-weight: 700; letter-spacing: 4px; }
+.blr-date-number { color: #fff; font-size: clamp(110px, 12vw, 168px); font-weight: 900; line-height: 1.15; letter-spacing: -8px; }
+.blr-date-number span { display: block; margin: 0 0 26px; color: var(--blr-orange); font-size: 12px; line-height: 1.5; letter-spacing: 4px; }
+.blr-date-location { display: flex; align-items: center; gap: 12px; padding-top: 24px; border-top: 1px solid #ffffff20; color: var(--blr-yellow); }
+.blr-date-location strong { display: block; color: #fff; font-size: 15px; }
+.blr-date-location span { display: block; margin-top: 5px; color: #a9b9cd; font-size: 13px; }
+.blr-date-footer { margin: 26px 0 0; color: #a9b9cd; font-size: 12px; }
+.blr-facts { border-bottom: 1px solid #e1e5e9; background: #fff; }
+.blr-facts-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.blr-facts-grid > div { display: flex; align-items: center; gap: 15px; padding: 26px 20px; border-right: 1px solid #e1e5e9; }
+.blr-facts-grid > div:first-child { padding-left: 0; }
+.blr-facts-grid > div:last-child { border-right: 0; }
+.blr-facts-grid svg { color: #c44321; flex-shrink: 0; }
+.blr-facts-grid span { color: #687586; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.blr-facts-grid strong { display: block; margin-top: 6px; color: var(--blr-ink); font-size: 14px; letter-spacing: 0; }
+.blr-section { padding: 80px 0; }
+.blr-page h2 { margin: 0 0 24px; font-size: clamp(32px, 4vw, 50px); font-weight: 900; line-height: 1.12; letter-spacing: -1.8px; }
+.blr-page h2 em { color: #c44321; font-style: normal; }
+.blr-overview { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.blr-copy { max-width: 450px; color: #536071; line-height: 1.8; }
+.blr-plan-card { padding: 32px; border: 1px solid #e1e5e9; border-radius: 20px; background: #fff; }
+.blr-page h3 { margin: 0 0 10px; font-size: 23px; line-height: 1.3; letter-spacing: -.5px; }
+.blr-plan-card > p { margin: 0; color: #687586; font-size: 14px; }
+.blr-plan-card ul { display: grid; gap: 24px; margin: 28px 0; padding: 0; list-style: none; }
+.blr-plan-card li { display: flex; align-items: flex-start; gap: 12px; }
+.blr-plan-card li svg { flex-shrink: 0; margin-top: 2px; color: #c44321; }
+.blr-plan-card li strong { display: block; font-size: 14px; }
+.blr-plan-card li span { display: block; margin-top: 5px; color: #687586; font-size: 13px; line-height: 1.7; }
+.blr-text-link { display: inline-flex; align-items: center; gap: 8px; color: #b83a1a; font-size: 14px; font-weight: 800; text-decoration: none; }
+.blr-text-link:hover { text-decoration: underline; }
+.blr-venue-section { background: #eef0ed; scroll-margin-top: 110px; }
+.blr-venue-grid { display: grid; grid-template-columns: .9fr 1.3fr; margin-top: 32px; overflow: hidden; border: 1px solid #dce1df; border-radius: 22px; background: #fff; }
+.blr-venue-info { padding: 36px; }
+.blr-venue-icon { display: inline-flex; margin-bottom: 24px; padding: 14px; border-radius: 14px; background: #fff0eb; color: #c44321; }
+.blr-venue-info address { margin: 18px 0; color: #536071; font-style: normal; font-size: 14px; line-height: 1.9; }
+.blr-venue-date { display: flex; align-items: center; gap: 9px; margin: 22px 0; font-size: 14px; font-weight: 700; }
+.blr-map-link { display: flex; margin-top: 18px; }
+.blr-map { display: block; width: 100%; height: 100%; min-height: 440px; border: 0; background: #e3e7e5; }
+.blr-closing { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 40px; border-radius: 22px; background: #07101c; color: #fff; }
+.blr-closing .blr-eyebrow { color: #ffc928; }
+.blr-closing h2 { color: #fff; margin-bottom: 14px; }
+.blr-closing h2 em { color: var(--blr-orange); }
+.blr-closing p:last-child { margin: 0; color: #bdc9d8; }
+.blr-closing .blr-button { flex-shrink: 0; }
+.blr-page a:focus-visible { outline: 3px solid #c44321; outline-offset: 5px; }
+@media (max-width: 900px) {
+  .blr-hero-grid { gap: 32px; grid-template-columns: 1.1fr 1fr; }
+  .blr-overview { gap: 32px; }
+  .blr-facts-grid > div { padding-inline: 14px; }
+  .blr-venue-grid { grid-template-columns: 1fr 1fr; }
+  .blr-venue-info { padding: 26px; }
+}
+@media (max-width: 700px) {
+  .blr-container { width: calc(100% - 32px); }
+  .blr-hero { padding: 50px 0; }
+  .blr-hero-grid, .blr-overview, .blr-venue-grid { grid-template-columns: 1fr; }
+  .blr-date-card { margin-top: 12px; }
+  .blr-date-number { font-size: 120px; }
+  .blr-facts-grid { grid-template-columns: 1fr; }
+  .blr-facts-grid > div, .blr-facts-grid > div:first-child { padding: 20px 0; border-right: 0; border-bottom: 1px solid #e1e5e9; }
+  .blr-facts-grid > div:last-child { border-bottom: 0; }
+  .blr-section { padding: 50px 0; }
+  .blr-plan-card { padding: 24px; }
+  .blr-map { min-height: 340px; height: 340px; }
+  .blr-closing { flex-direction: column; align-items: flex-start; padding: 30px 24px; }
+}
+@media (max-width: 400px) {
+  .blr-page h1 { font-size: 44px; letter-spacing: -2px; }
+  .blr-actions .blr-button { width: 100%; }
+  .blr-date-card { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blr-button { transition: none; }
+}
